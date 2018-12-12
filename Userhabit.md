@@ -34,12 +34,12 @@ https://www.userhabit.io/ko/documentations/sdk_android#guide_android
 
 ----
 
-#### Use Architecture
- ### MVVM with databinding
+### Use Architecture
+ #### MVVM with databinding
 
 ----
 
-#### Use Library
- ### Retrofit
- ### Glide
+### Use Library
+ #### Retrofit
+ #### Glide
 
