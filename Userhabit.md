@@ -1,8 +1,9 @@
 
-### Userhabit Manual Guide
+## Userhabit Manual Guide
  - 해당 샘플앱은 유저해빗 안드로이드 API 가이드 이해를 돕기 위함 입니다.
+----
 
-- Userhaibt Use API
+### Userhaibt Use API
  #### MainApplication.class
   - Userhabit.start()
   - Userhabit.setDebug()
