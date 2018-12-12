@@ -12,22 +12,26 @@
   - Userhabit.setSessionEndTime()
   - Userhabit.enableDeviceRandomID()
 
- #### MainActivity.class
+- MainActivity.class
   - Userhabit.setViewPager()
   - Userhabit.activityStart()
   - Userhabit.activityStop()
 
- #### ImageViewer.class
+- ImageViewer.class
   - Userhabit.addScrollView()
   - Userhabit.setScreen()
 
- #### PhotoDetailFragment.class
+- PhotoDetailFragment.class
   - Userhabit.setScreen()
 
- #### Android Manifest.xml
+- Android Manifest.xml
   - 인터넷, 네트워크, 알람 권한 추가
   - 서비스 등록.
   - targetSDK 28+ 아파치 리콰일러 등록
 
 #### 자세한 API 활용은 법은 아래 url을 참조해주세요.
 https://www.userhabit.io/ko/documentations/sdk_android#guide_android
+
+----
+
+#### Use Architecture
