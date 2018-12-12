@@ -4,7 +4,7 @@
 ----
 
 ### Userhaibt Use API
- #### MainApplication.class
+ - MainApplication.class
   - Userhabit.start()
   - Userhabit.setDebug()
   - Userhabit.setManualActivityMode()
